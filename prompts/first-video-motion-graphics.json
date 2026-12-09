@@ -1,0 +1,36 @@
+{
+  "project": "Box Office Bytes - First Video (Jailer Style)",
+  "duration": "55 seconds",
+  "resolution": "1080x1920 (9:16 Shorts)",
+  "style": "High-energy viral box office reel, Jailer/Rajinikanth style, punchy text, fire effects, actor images, realistic motion graphics",
+  "audio": {
+    "voiceover": "Energetic Indian English male voice only",
+    "music": "None or very minimal low volume",
+    "sfx": "Fire whoosh, cash register, impact hits, number counters, film reel"
+  },
+  "visual_style": "Dark background + gold/red fire effects + large bold text + real actor/poster images with glow",
+  "image_sources_instruction": "Use internal browser to download highest-quality official posters and stills from Wikipedia, official movie pages, Sacnilk, or Google Images. Place as full background or inside 3D cards. Overlay SVG + Three.js only.",
+  "scenes": [
+    {
+      "time": "0-5s",
+      "visual": "Ramayana official poster or lead actors with massive fire explosion + giant ₹1000 CR text smashing in",
+      "text": "₹1,000 CR INDIA GROSS in 14 DAYS!"
+    },
+    {
+      "time": "5-15s",
+      "visual": "Scrolling collection numbers + regional style breakdowns with actor images + fire",
+      "text": "India Net ₹840 Cr | Worldwide ₹1,500 Cr"
+    },
+    {
+      "time": "15-40s",
+      "visual": "Each release card with real poster/actor image + fire effect + language tag + big title",
+      "releases": ["ENE Repeat", "Bachelor Party D’eux", "OM (Dhanush + Mammootty)", "Godzilla Minus Zero", "Campus Diaries S2", "Dhindora S2", "Mr & Mrs Office"]
+    },
+    {
+      "time": "40-55s",
+      "visual": "BOB logo with fire + HIT or FLOP poll + Subscribe button",
+      "text": "HIT or FLOP? Comment Below"
+    }
+  ],
+  "instructions": "Make it look like popular Jailer box office reels. Use real actor images with fire and glow effects. Bold large text. Minimal clean background. Focus on visual punch and energy. SVG + Three.js for effects. Real images must be the background layer."
+}
