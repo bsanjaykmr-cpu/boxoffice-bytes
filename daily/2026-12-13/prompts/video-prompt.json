@@ -1,0 +1,39 @@
+{
+  "project": "Box Office Bytes - Sunday Recap 13 Dec 2026",
+  "duration": "50-60 seconds",
+  "style": "High-energy viral reel, Jailer-style, real posters as background, bold gold/red text, fire effects",
+  "audio": {
+    "voiceover": "Energetic Indian English only",
+    "music": "None or very low",
+    "sfx": "Fire whoosh, number counter, impact, cash"
+  },
+  "scenes": [
+    {
+      "time": "0-5s",
+      "background": "Ramayana official poster / Ranbir Kapoor still",
+      "text": "RAMAYANA STILL RUNNING STRONG!",
+      "subtext": "Day 37 • Worldwide ₹1,930 Cr"
+    },
+    {
+      "time": "5-15s",
+      "background": "Ramayana + Dangal comparison visual",
+      "text": "Needs only ~₹140 Cr more to beat Dangal"
+    },
+    {
+      "time": "15-35s",
+      "background": "Eetha, Maatrubhumi (Salman), Vrushakarma posters",
+      "text": "Eetha leading daily | Salman film crashes | Naga Chaitanya crosses ₹41 Cr"
+    },
+    {
+      "time": "35-50s",
+      "background": "Awards visual + Ramayana poster",
+      "text": "Bonus: Ramayana won Film of the Year!"
+    },
+    {
+      "time": "50-60s",
+      "background": "BOB logo",
+      "text": "Hit or Flop this week? Comment below!"
+    }
+  ],
+  "instruction": "Use real movie posters and actor stills as backgrounds. Overlay only clean SVG text + effects. High energy."
+}
