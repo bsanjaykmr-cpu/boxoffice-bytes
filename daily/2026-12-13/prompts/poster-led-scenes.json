@@ -1,0 +1,124 @@
+{
+  "reference": "https://www.youtube.com/shorts/4S1VwzJrs70",
+  "repository": "https://github.com/bsanjaykmr-cpu/boxoffice-bytes/tree/main/daily/2026-12-13",
+  "composition": {
+    "id": "BoxOfficeBytesPosterRecap",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationFrames": 1590,
+    "format": "H.264/AAC"
+  },
+  "inputs": {
+    "text": "content-info.md",
+    "script": "script.md",
+    "citations": "references.md",
+    "captions": "captions-en.srt",
+    "youtube": "youtube-metadata.md"
+  },
+  "assets": [
+    {
+      "id": "ramayana",
+      "title": "Ramayana: Rise of a Legend",
+      "sourcePage": "https://ramayanariseofalegend.com/gallery/",
+      "downloadUrl": "https://ramayanariseofalegend.com/images/synopsis_poster.jpg",
+      "credit": "Sony Pictures film site",
+      "localPath": "assets/posters/ramayana.jpg"
+    },
+    {
+      "id": "dangal",
+      "title": "Dangal",
+      "sourcePage": "https://www.bollywoodhungama.com/photos/first-look/dangal/dangal-110/",
+      "downloadUrl": "https://stat5.bollywoodhungama.in/wp-content/uploads/2017/05/Dangal.jpg",
+      "credit": "Bollywood Hungama first-look archive",
+      "localPath": "assets/posters/dangal.jpg"
+    },
+    {
+      "id": "eetha",
+      "title": "Eetha",
+      "sourcePage": "https://www.maddockfilms.com/",
+      "downloadUrl": "https://www.maddockfilms.com/_app/immutable/assets/ccdb67c1de18.eafRkhPC.jpg",
+      "credit": "Maddock Films",
+      "localPath": "assets/posters/eetha.jpg"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "sourcePage": "https://www.bollywoodhungama.com/photos/first-look/maatrubhumi/maatrubhumi-6/",
+      "downloadUrl": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/11/Maatrubhumi.jpg",
+      "credit": "Bollywood Hungama first-look archive",
+      "localPath": "assets/posters/maatrubhumi.jpg"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "sourcePage": "https://www.dtnext.in/entertainment/cinema/naga-chaitanyas-upcoming-film-titled-vrushakarma-first-look-poster-out-854295",
+      "downloadUrl": "https://media.assettype.com/dt-next%2Fimport%2Fh-upload%2F2025%2F11%2F24%2F878420-movie.jpg?auto=format%2Ccompress&fit=max&w=480",
+      "credit": "DT Next, credited to @chayakkineni",
+      "localPath": "assets/posters/vrushakarma.jpg"
+    }
+  ],
+  "scenes": [
+    {
+      "startFrame": 0,
+      "endFrameExclusive": 270,
+      "posters": [
+        "ramayana"
+      ],
+      "label": "Ramayana",
+      "headline": "₹1,930 Cr",
+      "metric": "Worldwide gross estimate · 12 Dec"
+    },
+    {
+      "startFrame": 270,
+      "endFrameExclusive": 540,
+      "posters": [
+        "dangal",
+        "ramayana"
+      ],
+      "label": "Dangal",
+      "headline": "The benchmark",
+      "metric": "Lifetime totals vary by tracker"
+    },
+    {
+      "startFrame": 540,
+      "endFrameExclusive": 776,
+      "posters": [
+        "eetha"
+      ],
+      "label": "Eetha",
+      "headline": "₹4.83 Cr",
+      "metric": "India advance gross · 12 Dec, 8 AM IST"
+    },
+    {
+      "startFrame": 776,
+      "endFrameExclusive": 930,
+      "posters": [
+        "maatrubhumi"
+      ],
+      "label": "Maatrubhumi",
+      "headline": "₹0.90 Cr",
+      "metric": "India net · 11 Dec, Day 8"
+    },
+    {
+      "startFrame": 930,
+      "endFrameExclusive": 1200,
+      "posters": [
+        "vrushakarma"
+      ],
+      "label": "Vrushakarma",
+      "headline": "₹41.75 Cr",
+      "metric": "Cumulative India net · 8 days"
+    },
+    {
+      "startFrame": 1200,
+      "endFrameExclusive": 1590,
+      "posters": [
+        "ramayana"
+      ],
+      "label": "Ramayana",
+      "headline": "Film of the Year",
+      "metric": "Bollywood Hungama India Entertainment Awards · 2 Dec"
+    }
+  ]
+}
