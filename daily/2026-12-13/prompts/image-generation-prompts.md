@@ -1,16 +1,16 @@
-# Image Generation Prompts – 13 Dec 2026
+# Sunday image prompts
 
-## Thumbnail / Main Graphic
-Prompt: Cinematic dark background, Ramayana poster style with Ranbir Kapoor as Rama holding bow, large bold gold text "STILL RUNNING STRONG" and "₹1,930 Cr", fire and glow effects, high contrast, 16:9 or 9:16, ultra realistic, 8K quality.
+Generate an original photoreal editorial still life for a 9:16 box-office video. Use a brass film reel, blank ticket stubs and a carved bow, with dark navy lighting, warm amber highlights, and open space for type. Avoid embedded lettering and numerals.
 
-## Comparison Card
-Prompt: Split image, left side Ramayana epic poster, right side Dangal poster style, big text in middle "₹140 Cr away from record", gold and red colors, dramatic lighting.
+Typeset the text from these production cards after generating the artwork.
 
-## Weekly Snapshot Card
-Prompt: Three movie posters side by side (Eetha, Maatrubhumi with Salman, Vrushakarma with Naga Chaitanya), dark background, bold white and gold numbers, fire accents, vertical 9:16 format.
+| Card | Overlay |
+| --- | --- |
+| 01-ramayana-worldwide.jpg | RAMAYANA / ₹1,930 CR / Worldwide gross estimate |
+| 02-dangal-watch.jpg | THE DANGAL BENCHMARK / Lifetime totals vary by tracker |
+| 03-weekly-snapshot.jpg | EETHA ₹4.83 CR / 12 Dec, 8 AM India advance gross / MAATRUBHUMI ₹0.90 CR / 11 Dec India net |
+| 04-vrushakarma.jpg | VRUSHAKARMA / ₹41.75 CR / Cumulative India net after 8 days |
+| 05-awards.jpg | RAMAYANA / FILM OF THE YEAR / Bollywood Hungama India Entertainment Awards |
+| thumbnail.jpg | RAMAYANA / ₹1,930 CR / WORLDWIDE GROSS |
 
-## Awards Highlight
-Prompt: Golden award trophy with Ramayana poster in background, text "Film of the Year", cinematic lighting, metallic gold, high quality.
-
-## Logo Watermark
-Use existing BOB metallic logo with film reel and ₹ symbol.
+Canvas 1080 × 1920. Use high-contrast ivory and gold text. Keep body text above the bottom Shorts controls.

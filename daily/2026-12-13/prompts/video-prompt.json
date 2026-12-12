@@ -1,39 +1,46 @@
 {
-  "project": "Box Office Bytes - Sunday Recap 13 Dec 2026",
-  "duration": "50-60 seconds",
-  "style": "High-energy viral reel, Jailer-style, real posters as background, bold gold/red text, fire effects",
-  "audio": {
-    "voiceover": "Energetic Indian English only",
-    "music": "None or very low",
-    "sfx": "Fire whoosh, number counter, impact, cash"
+  "project": "Box Office Bytes | Sunday Recap | 13 December 2026",
+  "duration_seconds": 53,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
   },
+  "audio": {
+    "narration": "Clear Indian English, energetic and conversational",
+    "music": "None"
+  },
+  "edit": "Use the supplied vertical cards with short clean transitions. Keep the on-screen metric labels and use the exact spoken amounts in script.md. Maintain safe space for Shorts controls.",
   "scenes": [
     {
-      "time": "0-5s",
-      "background": "Ramayana official poster / Ranbir Kapoor still",
-      "text": "RAMAYANA STILL RUNNING STRONG!",
-      "subtext": "Day 37 • Worldwide ₹1,930 Cr"
+      "in": 0,
+      "out": 9,
+      "asset": "assets/01-ramayana-worldwide.jpg",
+      "voice": "Ramayana is still earning after five weeks in cinemas. The latest trade snapshot puts its worldwide total at about one thousand nine hundred and thirty crore rupees."
     },
     {
-      "time": "5-15s",
-      "background": "Ramayana + Dangal comparison visual",
-      "text": "Needs only ~₹140 Cr more to beat Dangal"
+      "in": 9,
+      "out": 18,
+      "asset": "assets/02-dangal-watch.jpg",
+      "voice": "Dangal is the benchmark to watch. Trackers report different lifetime totals, so the exact gap depends on the source."
     },
     {
-      "time": "15-35s",
-      "background": "Eetha, Maatrubhumi (Salman), Vrushakarma posters",
-      "text": "Eetha leading daily | Salman film crashes | Naga Chaitanya crosses ₹41 Cr"
+      "in": 18,
+      "out": 31,
+      "asset": "assets/03-weekly-snapshot.jpg",
+      "voice": "Eetha led Saturday’s eight A M advance booking snapshot at four point eight three crore gross in India. On Friday, Salman Khan’s Maatrubhumi earned ninety lakh rupees India net."
     },
     {
-      "time": "35-50s",
-      "background": "Awards visual + Ramayana poster",
-      "text": "Bonus: Ramayana won Film of the Year!"
+      "in": 31,
+      "out": 40,
+      "asset": "assets/04-vrushakarma.jpg",
+      "voice": "Naga Chaitanya’s Vrushakarma reached forty-one point seven five crore rupees India net after eight days."
     },
     {
-      "time": "50-60s",
-      "background": "BOB logo",
-      "text": "Hit or Flop this week? Comment below!"
+      "in": 40,
+      "out": 53,
+      "asset": "assets/05-awards.jpg",
+      "voice": "And Ramayana won Film of the Year at the Bollywood Hungama India Entertainment Awards. Can it catch Dangal? Tell us in the comments."
     }
-  ],
-  "instruction": "Use real movie posters and actor stills as backgrounds. Overlay only clean SVG text + effects. High energy."
+  ]
 }
