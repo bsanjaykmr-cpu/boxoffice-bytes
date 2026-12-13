@@ -1,0 +1,305 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "audio": "AAC",
+  "video": "H.264",
+  "look": "Pearl and dove gray with dusty rose, ink-colored type and blush accents",
+  "edits": [
+    {
+      "date": "2026-12-14",
+      "day": "monday",
+      "topic": "Weekend Collections Teaser",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-14-monday/production.md",
+      "conceptScript": "2026-12-14-monday/script.md",
+      "imageBrief": "2026-12-14-monday/image-prompts.md",
+      "heroImage": "assets/generated/weekend.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [
+        {
+          "film": "Eetha",
+          "localReuse": "daily/2026-12-13/assets/posters/eetha.jpg",
+          "source": "https://www.maddockfilms.com/"
+        }
+      ],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "WEEKEND COLLECTIONS",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "FRI 11 DEC · ₹6.35 CR",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "SAT 12 DEC · ₹12.20 CR / FRI–SAT · ₹18.55 CR INDIA NET",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "FRI–SAT TRADE ESTIMATE",
+          "motion": "CTA hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "day": "tuesday",
+      "topic": "Star Fees Quick Reveal",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-15-tuesday/production.md",
+      "conceptScript": "2026-12-15-tuesday/script.md",
+      "imageBrief": "2026-12-15-tuesday/image-prompts.md",
+      "heroImage": "assets/generated/star-fees.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "GUESS THE SIGNING FEE",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "₹5,000 · FIRST FILM SIGNING FEE",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "SIGNING FEE / BONUSES / PROFIT SHARE",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "WHAT DID YOU GUESS?",
+          "motion": "CTA hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "day": "wednesday",
+      "topic": "Budget vs Collection Snapshot",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-16-wednesday/production.md",
+      "conceptScript": "2026-12-16-wednesday/script.md",
+      "imageBrief": "2026-12-16-wednesday/image-prompts.md",
+      "heroImage": "assets/generated/budget.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "₹100 CR GROSS · PROFIT?",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "ILLUSTRATIVE EXAMPLE · ₹80 CR BUDGET / ₹100 CR GROSS",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "TICKET SALES → REVENUE SHARES",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "COMPARE PRODUCER RECEIPTS WITH TOTAL COSTS",
+          "motion": "CTA hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "day": "thursday",
+      "topic": "This Week’s Key Releases",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-17-thursday/production.md",
+      "conceptScript": "2026-12-17-thursday/script.md",
+      "imageBrief": "2026-12-17-thursday/image-prompts.md",
+      "heroImage": "assets/generated/releases.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [
+        {
+          "film": "Avengers: Doomsday",
+          "source": "https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735"
+        },
+        {
+          "film": "Dune: Part Three",
+          "source": "https://www.dunemovie.com/"
+        }
+      ],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "THIS WEEK IN CINEMAS",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "AVENGERS: DOOMSDAY · 17 DEC · INDIA",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "DUNE: PART THREE · 18 DEC · INDIA",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "YOUR FIRST PICK?",
+          "motion": "CTA hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "day": "friday",
+      "topic": "Opening Day / Predictions Teaser",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-18-friday/production.md",
+      "conceptScript": "2026-12-18-friday/script.md",
+      "imageBrief": "2026-12-18-friday/image-prompts.md",
+      "heroImage": "assets/generated/opening.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "OPENING DAY WATCH",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "TICKETS SOLD / SHOW COUNT",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "OCCUPANCY / TICKET PRICE / WALK-INS",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "WHICH SIGNAL MATTERS MOST?",
+          "motion": "CTA hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day": "saturday",
+      "topic": "Early Ratings Snapshot",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-19-saturday/production.md",
+      "conceptScript": "2026-12-19-saturday/script.md",
+      "imageBrief": "2026-12-19-saturday/image-prompts.md",
+      "heroImage": "assets/generated/ratings.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "ILLUSTRATION · 9/10 · 20 VOTES",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "ILLUSTRATION · 8/10 · 2,000 VOTES",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "AUDIENCE SCORE / CRITIC REVIEWS",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "WHAT DO YOU CHECK FIRST?",
+          "motion": "CTA hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "day": "sunday",
+      "topic": "Weekly Recap Teaser",
+      "runSeconds": 36,
+      "postWindow": "08:00–10:00 IST",
+      "production": "2026-12-20-sunday/production.md",
+      "conceptScript": "2026-12-20-sunday/script.md",
+      "imageBrief": "2026-12-20-sunday/image-prompts.md",
+      "heroImage": "assets/generated/recap.jpg",
+      "endImage": "assets/generated/end-card.jpg",
+      "posters": [],
+      "use": "Hero plate frames 0–749; crop and reframe per beat. Apply shared end plate from frame 750. On named-film tracks, use locally available verified publicity posters on the matching film beats. Use the generated plate for intro/transition or as the background behind film art.",
+      "shots": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 120,
+          "overlay": "WEEKLY RECAP TEASER",
+          "motion": "clean title reveal"
+        },
+        {
+          "startFrame": 120,
+          "endFrameExclusive": 420,
+          "overlay": "COMPARE THE SAME DATES",
+          "motion": "poster or number pop"
+        },
+        {
+          "startFrame": 420,
+          "endFrameExclusive": 750,
+          "overlay": "WEEKDAY HOLD / SURPRISE PERFORMER",
+          "motion": "match wipe with next graphic"
+        },
+        {
+          "startFrame": 750,
+          "endFrameExclusive": 1080,
+          "overlay": "YOUR SURPRISE PICK?",
+          "motion": "CTA hold"
+        }
+      ]
+    }
+  ]
+}

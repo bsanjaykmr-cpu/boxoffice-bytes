@@ -16,10 +16,13 @@ These are fixed weekly pillar topics. No heavy reliance on one single film (Rama
 | 19 Dec | Saturday | Early Ratings Snapshot |
 | 20 Dec | Sunday | Weekly Recap Teaser |
 
-Each folder contains:
-- `script.md`
-- `image-prompts.md` (for ChatGPT – light theme)
-- `references.md`
-- Ready for ChatGPT to generate Anti-Gravity prompt
+**Production handoff**
 
-**Light Theme Direction:** Pinkish + grayish tones, soft lighting, cinematic but bright, realistic, high quality. Not dark/gold-heavy.
+- [Copy-ready Anti Gravity batch prompt](anti-gravity-batch-prompt.md)
+- [Frame-level batch and assets JSON](batch-render.json)
+- [Reusable ChatGPT prompt generator template](prompt-generator-template.md)
+- [Generated light-theme artwork](assets/generated/)
+
+Each date folder includes the original script outline and image brief, plus `production.md` with the timed narration, overlays, cover copy, source notes and upload metadata. The 36-second cuts are for the 8–10 AM IST slots. The current evening series is prepared separately from recent verified updates.
+
+**Light Theme Direction:**** Pinkish + grayish tones, soft lighting, cinematic but bright, realistic, high quality. Not dark/gold-heavy.
