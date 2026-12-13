@@ -1,0 +1,64 @@
+{
+  "dateRange": [
+    "2026-12-11",
+    "2026-12-13"
+  ],
+  "unit": "INR crore",
+  "metric": "India net",
+  "source": "BoxOffice India 24 confirmed individual-film day rows",
+  "status": "through_saturday",
+  "checkSundayAt": "2026-12-13T21:00:00+05:30",
+  "sundayLiveURL": "https://www.boxofficeindia24.com/box-office-collection/dec-13-2026",
+  "records": [
+    {
+      "id": "eetha",
+      "title": "Eetha",
+      "friday": 6.35,
+      "saturday": 12.2,
+      "sunday": null,
+      "throughSaturday": 18.55,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/eetha/box-office-collection"
+    },
+    {
+      "id": "ramayana",
+      "title": "Ramayana: Part 1",
+      "friday": 1.92,
+      "saturday": 4.25,
+      "sunday": null,
+      "throughSaturday": 6.17,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/ramayana/box-office-collection"
+    },
+    {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "friday": 2.1,
+      "saturday": 3.89,
+      "sunday": null,
+      "throughSaturday": 5.99,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/idupu-kayitham/box-office-collection"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "friday": 1.79,
+      "saturday": 2.7,
+      "sunday": null,
+      "throughSaturday": 4.49,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/vrushakarma/box-office-collection"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "friday": 0.95,
+      "saturday": 1.34,
+      "sunday": null,
+      "throughSaturday": 2.29,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/maatrubhumi-may-war-rest-in-peace/box-office-collection"
+    }
+  ]
+}

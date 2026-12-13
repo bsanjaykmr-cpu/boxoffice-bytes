@@ -1,0 +1,187 @@
+{
+  "reference": "https://www.youtube.com/shorts/4S1VwzJrs70",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video": "H.264",
+    "audio": "AAC"
+  },
+  "posters": [
+    {
+      "id": "ramayana",
+      "title": "Ramayana: Rise of a Legend",
+      "sourcePage": "https://ramayanariseofalegend.com/gallery/",
+      "downloadUrl": "https://ramayanariseofalegend.com/images/synopsis_poster.jpg",
+      "credit": "Sony Pictures film site",
+      "localPath": "assets/posters/ramayana.jpg",
+      "reuse": "../2026-12-13/assets/posters/ramayana.jpg"
+    },
+    {
+      "id": "eetha",
+      "title": "Eetha",
+      "sourcePage": "https://www.maddockfilms.com/",
+      "downloadUrl": "https://www.maddockfilms.com/_app/immutable/assets/ccdb67c1de18.eafRkhPC.jpg",
+      "credit": "Maddock Films",
+      "localPath": "assets/posters/eetha.jpg",
+      "reuse": "../2026-12-13/assets/posters/eetha.jpg"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "sourcePage": "https://www.bollywoodhungama.com/photos/first-look/maatrubhumi/maatrubhumi-6/",
+      "downloadUrl": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/11/Maatrubhumi.jpg",
+      "credit": "Bollywood Hungama first-look archive",
+      "localPath": "assets/posters/maatrubhumi.jpg",
+      "reuse": "../2026-12-13/assets/posters/maatrubhumi.jpg"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "sourcePage": "https://www.dtnext.in/entertainment/cinema/naga-chaitanyas-upcoming-film-titled-vrushakarma-first-look-poster-out-854295",
+      "downloadUrl": "https://media.assettype.com/dt-next%2Fimport%2Fh-upload%2F2025%2F11%2F24%2F878420-movie.jpg?auto=format%2Ccompress&fit=max&w=1200",
+      "credit": "DT Next, credited to @chayakkineni",
+      "localPath": "assets/posters/vrushakarma.jpg",
+      "reuse": "../2026-12-13/assets/posters/vrushakarma.jpg"
+    },
+    {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "sourcePage": "https://www.district.in/movies/idupu-kayitham-movie-tickets-in-zirakpur-MV239237",
+      "downloadUrl": "https://cdn.district.in/movies-assets/images/cinema/idupu-poster-adce71a0-df58-11f1-832b-f395af77baac.jpg?im=Resize%2Cwidth%3D400",
+      "officialTrailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+      "credit": "District theatrical listing publicity poster; Bunny Vas Works official trailer for identity",
+      "localPath": "assets/posters/idupu-kayitham.jpg"
+    }
+  ],
+  "generatedPlates": [
+    {
+      "id": "ticket-punch",
+      "path": "assets/generated/ticket-punch.jpg",
+      "use": "AM hook / Eetha opening transition, 6 frames behind poster"
+    },
+    {
+      "id": "auditorium",
+      "path": "assets/generated/auditorium.jpg",
+      "use": "PM opening / soft dark overlay behind chart"
+    },
+    {
+      "id": "film-reel",
+      "path": "assets/generated/film-reel.jpg",
+      "use": "PM data match-wipe / Eetha to weekend comparisons"
+    },
+    {
+      "id": "ticket-counter",
+      "path": "assets/generated/ticket-counter.jpg",
+      "use": "End card / background under film title and comment question"
+    }
+  ],
+  "edits": {
+    "morning": {
+      "durationFrames": 1020,
+      "window": "08:00–10:00 IST",
+      "scenes": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 105,
+          "primary": "eetha",
+          "graphic": "ticket-punch",
+          "motion": "Poster fills first frame; title at frame 1; snap zoom; amber accent for 6 frames"
+        },
+        {
+          "startFrame": 105,
+          "endFrameExclusive": 345,
+          "primary": "eetha",
+          "graphic": null,
+          "motion": "Fri then Sat numbers; hold periods and India net captions; 5-frame overshoot and settle"
+        },
+        {
+          "startFrame": 345,
+          "endFrameExclusive": 580,
+          "primary": "ramayana",
+          "graphic": null,
+          "motion": "Subtle directional switch; one number, upper-third faces and restrained parallax"
+        },
+        {
+          "startFrame": 580,
+          "endFrameExclusive": 820,
+          "primary": "idupu-kayitham",
+          "graphic": null,
+          "motion": "Six-frame match wipe; Telugu opener price figure at center; keep portrait recognisable"
+        },
+        {
+          "startFrame": 820,
+          "endFrameExclusive": 1020,
+          "primary": "eetha",
+          "graphic": "ticket-counter",
+          "motion": "Ticket counter behind question; poster drifts; pause on CTA"
+        }
+      ]
+    },
+    "evening": {
+      "durationFrames": 1740,
+      "window": "18:00–20:00 IST",
+      "scenes": [
+        {
+          "startFrame": 0,
+          "endFrameExclusive": 99,
+          "primary": "eetha",
+          "graphic": "auditorium",
+          "motion": "Poster-led hero opening; no blank intro"
+        },
+        {
+          "startFrame": 99,
+          "endFrameExclusive": 390,
+          "primary": "eetha",
+          "graphic": null,
+          "motion": "Day bars drawn in sequence, use same scale; numeral lands with soft impact"
+        },
+        {
+          "startFrame": 390,
+          "endFrameExclusive": 650,
+          "primary": "ramayana",
+          "graphic": "film-reel",
+          "motion": "6-frame amber match wipe; amount pop and tracking underline"
+        },
+        {
+          "startFrame": 650,
+          "endFrameExclusive": 905,
+          "primary": "idupu-kayitham",
+          "graphic": null,
+          "motion": "8-frame masked reveal; close zoom followed by hold"
+        },
+        {
+          "startFrame": 905,
+          "endFrameExclusive": 1130,
+          "primary": "vrushakarma",
+          "graphic": null,
+          "motion": "Counter reveal; two-depth poster plane if available"
+        },
+        {
+          "startFrame": 1130,
+          "endFrameExclusive": 1330,
+          "primary": "maatrubhumi",
+          "graphic": null,
+          "motion": "Side-swipe, stable numbers with label"
+        },
+        {
+          "startFrame": 1330,
+          "endFrameExclusive": 1550,
+          "primary": null,
+          "graphic": "auditorium",
+          "motion": "Verified comparable total scoreboard; stagger by 5 frames"
+        },
+        {
+          "startFrame": 1550,
+          "endFrameExclusive": 1740,
+          "primary": "eetha",
+          "graphic": "ticket-counter",
+          "motion": "CTA snap and hold; allow enough time to read"
+        }
+      ]
+    }
+  },
+  "research": "box-office-data.json",
+  "script": "script.md",
+  "metadata": "youtube-metadata.md"
+}
