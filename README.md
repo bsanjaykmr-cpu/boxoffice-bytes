@@ -53,4 +53,5 @@ See `prompts/` and `notes/` folders for full JSON prompts and detailed chat hist
 1. Upload first Shorts video
 2. Pin comment: "Hit or flop? Comment below."
 3. Cross-post to Facebook/Instagram
-4. Consistent daily posting window: 6–8 PM IST
+4. Morning Shorts publish 8–10 AM IST. Produce and schedule the next Sunday–Saturday batch before the week begins.
+5. Evening Shorts publish 6–8 PM IST. Prepare and schedule each reel the preceding day from information verified by that day's IST cutoff.
