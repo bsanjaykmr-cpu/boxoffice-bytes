@@ -1,0 +1,85 @@
+{
+  "unit": "INR crore",
+  "metric": "India net",
+  "source": "BoxOffice India 24",
+  "throughConfirmed": "2026-12-12",
+  "period": [
+    "2026-12-11",
+    "2026-12-13"
+  ],
+  "reportingCutoffIST": "2026-12-13T21:50:00+05:30",
+  "sourceSnapshotIST": "2026-12-13T21:45:00+05:30",
+  "status": "provisional_weekend_sunday_projected",
+  "records": [
+    {
+      "id": "eetha",
+      "title": "Eetha",
+      "friday": 6.35,
+      "saturday": 12.2,
+      "sunday": null,
+      "throughSaturday": 18.55,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/eetha/box-office-collection",
+      "sundayProjection": 14.62,
+      "weekendProjection": 33.17,
+      "sundayStatus": "projected_at_21_45_ist",
+      "sundaySource": "https://www.boxofficeindia24.com/movie/eetha/box-office-collection/Eetha_2026_Box_Office_Collection_Day_10"
+    },
+    {
+      "id": "ramayana",
+      "title": "Ramayana: Part 1",
+      "friday": 1.92,
+      "saturday": 4.25,
+      "sunday": null,
+      "throughSaturday": 6.17,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/ramayana/box-office-collection",
+      "sundayProjection": 5.17,
+      "weekendProjection": 11.34,
+      "sundayStatus": "projected_at_21_45_ist",
+      "sundaySource": "https://www.boxofficeindia24.com/movie/ramayana/box-office-collection/Ramayana_2026_Box_Office_Collection_Day_39"
+    },
+    {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "friday": 2.1,
+      "saturday": 3.89,
+      "sunday": null,
+      "throughSaturday": 5.99,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/idupu-kayitham/box-office-collection",
+      "sundayProjection": 4.86,
+      "weekendProjection": 10.85,
+      "sundayStatus": "projected_at_21_45_ist",
+      "sundaySource": "https://www.boxofficeindia24.com/movie/idupu-kayitham/box-office-collection/Idupu_Kayitham_2026_Box_Office_Collection_Day_3"
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "friday": 1.79,
+      "saturday": 2.7,
+      "sunday": null,
+      "throughSaturday": 4.49,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/vrushakarma/box-office-collection",
+      "sundayProjection": 2.58,
+      "weekendProjection": 7.07,
+      "sundayStatus": "projected_at_21_45_ist",
+      "sundaySource": "https://www.boxofficeindia24.com/movie/vrushakarma/box-office-collection/Vrushakarma_2026_Box_Office_Collection_Day_10"
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "friday": 0.95,
+      "saturday": 1.34,
+      "sunday": null,
+      "throughSaturday": 2.29,
+      "weekendTotal": null,
+      "source": "https://www.boxofficeindia24.com/movie/maatrubhumi-may-war-rest-in-peace/box-office-collection",
+      "sundayProjection": 1.58,
+      "weekendProjection": 3.87,
+      "sundayStatus": "projected_at_21_45_ist",
+      "sundaySource": "https://www.boxofficeindia24.com/movie/maatrubhumi-may-war-rest-in-peace/box-office-collection/Maatrubhumi_May_War_Rest_in_Peace_2026_Box_Office_Collection_Day_10"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "edition": "evening-v2",
+  "localPolicy": "Download and verify locally. The source artwork and art-bearing exports are kept outside the public repo.",
+  "posters": [
+    {
+      "id": "ramayana",
+      "title": "Ramayana: Rise of a Legend",
+      "sourcePage": "https://ramayanariseofalegend.com/gallery/",
+      "downloadUrl": "https://ramayanariseofalegend.com/images/synopsis_poster.jpg",
+      "credit": "Sony Pictures film site",
+      "localPath": "assets/posters/ramayana.jpg",
+      "repoPath": "daily/2026-12-14/assets/posters/ramayana.jpg",
+      "dimensions": [
+        1400,
+        2100
+      ],
+      "format": "JPEG",
+      "sha256": "b4030a375e70b7920d3ff515b6c0160d32b191935f3e8bf8bd75ab7a4ddc76d7",
+      "commitPolicy": "local_only_no_rehosting_rights_recorded",
+      "visualCheck": "Decoded and checked against the credited film artwork on 13 December 2026."
+    },
+    {
+      "id": "eetha",
+      "title": "Eetha",
+      "sourcePage": "https://www.maddockfilms.com/",
+      "downloadUrl": "https://www.maddockfilms.com/_app/immutable/assets/ccdb67c1de18.eafRkhPC.jpeg",
+      "credit": "Maddock Films",
+      "localPath": "assets/posters/eetha.jpg",
+      "repoPath": "daily/2026-12-14/assets/posters/eetha.jpg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "format": "JPEG",
+      "sha256": "f4c0b8095b125fd29bcbc1919fc2952ace696c95dc1488fb2caa8ff2b0bf6652",
+      "commitPolicy": "local_only_no_rehosting_rights_recorded",
+      "visualCheck": "Decoded and checked against the credited film artwork on 13 December 2026."
+    },
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "sourcePage": "https://urbanasian.com/entertainment/bollywood/2026/11/salman-khans-maatrubhumi-may-war-rest-in-peace-to-release-on-4th-december/",
+      "downloadUrl": "https://urbanasian.com/wp-content/uploads/2026/11/IMG_9729.webp",
+      "credit": "Salman Khan team publicity still, credited by Urban Asian",
+      "localPath": "assets/posters/maatrubhumi.webp",
+      "officialTrailer": "https://www.youtube.com/watch?v=fA8-gXDoAk8",
+      "repoPath": "daily/2026-12-14/assets/posters/maatrubhumi.webp",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "16fd17fdab87aa3952c93b13f8ce3bcef687adfcc37e60816b6cade5f64920fd",
+      "commitPolicy": "local_only_no_rehosting_rights_recorded",
+      "visualCheck": "Decoded and checked against the credited film artwork on 13 December 2026."
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "sourcePage": "https://www.dtnext.in/entertainment/cinema/naga-chaitanyas-upcoming-film-titled-vrushakarma-first-look-poster-out-854295",
+      "downloadUrl": "https://media.assettype.com/dt-next%2Fimport%2Fh-upload%2F2025%2F11%2F24%2F878420-movie.jpg?auto=format%2Ccompress&fit=max&w=1200",
+      "credit": "DT Next, credited to @chayakkineni",
+      "localPath": "assets/posters/vrushakarma.jpg",
+      "repoPath": "daily/2026-12-14/assets/posters/vrushakarma.jpg",
+      "dimensions": [
+        1200,
+        720
+      ],
+      "format": "JPEG",
+      "sha256": "fffb355467d890955778e8dac290ec44fc58848406d02b591643555f9e688b7f",
+      "commitPolicy": "local_only_no_rehosting_rights_recorded",
+      "visualCheck": "Decoded and checked against the credited film artwork on 13 December 2026."
+    },
+    {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "sourcePage": "https://www.district.in/movies/idupu-kayitham-movie-tickets-in-zirakpur-MV239237",
+      "downloadUrl": "https://cdn.district.in/movies-assets/images/cinema/idupu-poster-adce71a0-df58-11f1-832b-f395af77baac.jpg",
+      "officialTrailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+      "credit": "District theatrical listing publicity poster; Bunny Vas Works official trailer for identity",
+      "localPath": "assets/posters/idupu-kayitham.jpg",
+      "repoPath": "daily/2026-12-14/assets/posters/idupu-kayitham.jpg",
+      "dimensions": [
+        600,
+        800
+      ],
+      "format": "JPEG",
+      "sha256": "9be9f529783085886ead812d6710db261693e06396a9dcc8b9dd02bdb9adb6d0",
+      "commitPolicy": "local_only_no_rehosting_rights_recorded",
+      "visualCheck": "Decoded and checked against the credited film artwork on 13 December 2026."
+    }
+  ]
+}

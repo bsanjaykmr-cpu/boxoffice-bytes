@@ -1,0 +1,180 @@
+{
+  "revision": "evening-v2",
+  "publishingDate": "2026-12-14",
+  "publishingWindowIST": "18:00–20:00",
+  "suggestedPublishTimeIST": "19:00",
+  "platformScheduleVerified": false,
+  "reportingCutoffIST": "2026-12-13T21:50:00+05:30",
+  "sourceSnapshotIST": "2026-12-13T21:45:00+05:30",
+  "reference": "https://www.youtube.com/shorts/4S1VwzJrs70",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video": "H.264",
+    "audio": "AAC"
+  },
+  "durationFrames": 1740,
+  "dataRepoPath": "daily/2026-12-14/evening-box-office-data.json",
+  "posterManifestRepoPath": "daily/2026-12-14/prompts/poster-manifest.json",
+  "coverRepoPath": "daily/2026-12-14/assets/evening-v2/cover.jpg",
+  "coverUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/cover.jpg",
+  "scenes": [
+    {
+      "id": "eetha-weekend",
+      "startFrame": 0,
+      "endFrameExclusive": 240,
+      "posterId": "eetha",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/eetha.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/eetha-weekend.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/eetha-weekend.png",
+      "label": "EETHA",
+      "amountINRCrore": 33.17,
+      "metric": "INDIA NET  ·  11–13 DEC",
+      "status": "PROVISIONAL",
+      "labelIn": 1,
+      "amountIn": 9,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "Eetha is tracking thirty-three point one seven crore this weekend.",
+        "That’s India net, with Sunday still provisional."
+      ]
+    },
+    {
+      "id": "eetha-saturday",
+      "startFrame": 240,
+      "endFrameExclusive": 420,
+      "posterId": "eetha",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/eetha.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/eetha-saturday.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/eetha-saturday.png",
+      "label": "EETHA",
+      "amountINRCrore": 12.2,
+      "metric": "INDIA NET  ·  SAT · 12 DEC",
+      "status": "TRADE ESTIMATE",
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "Saturday alone brought in twelve point two crore in India net."
+      ]
+    },
+    {
+      "id": "eetha-sunday",
+      "startFrame": 420,
+      "endFrameExclusive": 660,
+      "posterId": "eetha",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/eetha.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/eetha-sunday.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/eetha-sunday.png",
+      "label": "EETHA",
+      "amountINRCrore": 14.62,
+      "metric": "INDIA NET  ·  SUN · 13 DEC",
+      "status": "PROVISIONAL",
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "The tracker projected fourteen point six two crore on Sunday night.",
+        "That puts Eetha ahead among these five."
+      ]
+    },
+    {
+      "id": "ramayana",
+      "startFrame": 660,
+      "endFrameExclusive": 870,
+      "posterId": "ramayana",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/ramayana.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/ramayana.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/ramayana.png",
+      "label": "RAMAYANA",
+      "amountINRCrore": 11.34,
+      "metric": "INDIA NET  ·  11–13 DEC",
+      "status": "PROVISIONAL",
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "Ramayana is tracking eleven point three four crore for the same three days."
+      ]
+    },
+    {
+      "id": "idupu-kayitham",
+      "startFrame": 870,
+      "endFrameExclusive": 1140,
+      "posterId": "idupu-kayitham",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/idupu-kayitham.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/idupu-kayitham.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/idupu-kayitham.png",
+      "label": "IDUPU KAYITHAM",
+      "amountINRCrore": 10.85,
+      "metric": "INDIA NET  ·  11–13 DEC",
+      "status": "PROVISIONAL",
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "Telugu newcomer Idupu Kayitham is close behind.",
+        "Its opening weekend is tracking ten point eight five crore India net."
+      ]
+    },
+    {
+      "id": "vrushakarma",
+      "startFrame": 1140,
+      "endFrameExclusive": 1320,
+      "posterId": "vrushakarma",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/vrushakarma.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/vrushakarma.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/vrushakarma.png",
+      "label": "VRUSHAKARMA",
+      "amountINRCrore": 7.07,
+      "metric": "INDIA NET  ·  11–13 DEC",
+      "status": "PROVISIONAL",
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "Vrushakarma is looking at seven point zero seven crore."
+      ]
+    },
+    {
+      "id": "maatrubhumi",
+      "startFrame": 1320,
+      "endFrameExclusive": 1500,
+      "posterId": "maatrubhumi",
+      "backgroundRepoPath": "daily/2026-12-14/assets/posters/maatrubhumi.webp",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/maatrubhumi.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/maatrubhumi.png",
+      "label": "MAATRUBHUMI",
+      "amountINRCrore": 3.87,
+      "metric": "INDIA NET  ·  11–13 DEC",
+      "status": "PROVISIONAL",
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Full bleed, subtle 104→109% push; cut on beat. Pop label, then amount.",
+      "narration": [
+        "And Maatrubhumi is tracking three point eight seven crore."
+      ]
+    },
+    {
+      "id": "cta",
+      "startFrame": 1500,
+      "endFrameExclusive": 1740,
+      "posterId": null,
+      "backgroundRepoPath": "daily/2026-12-14/assets/generated/ticket-counter.jpg",
+      "graphicRepoPath": "daily/2026-12-14/assets/evening-v2/cta.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-14/assets/evening-v2/cta.png",
+      "label": "WHICH FILM",
+      "amountINRCrore": null,
+      "metric": "",
+      "status": null,
+      "labelIn": 1,
+      "amountIn": 8,
+      "motion": "Slow supporting plate push. Hold for the question.",
+      "narration": [
+        "These are trade estimates from Sunday night.",
+        "Which film surprised you? Tell us below and follow Box Office Bytes."
+      ]
+    }
+  ]
+}

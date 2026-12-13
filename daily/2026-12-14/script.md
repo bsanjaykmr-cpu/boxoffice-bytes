@@ -28,3 +28,19 @@ Baseline scripts are ready to use. They refer to a **Friday–Saturday** cut. Af
 ### Friday–Sunday revision
 
 For the morning hook, name the confirmed weekend leader if the complete tracker chart supports it, or phrase it as the leader among the films covered. In the evening cut, show a three-day Eetha sequence, refresh each total and re-sort the final scoreboard. Keep the Telugu opening story anchored to the correct period. If the full chart changes the lead angle, revise the cover and title with it.
+
+## Evening v2 | 58 seconds | 11–13 December
+This is the active evening narration for the 13 December 2026, 21:50 IST cutoff. The 13 December 2026, 21:45 IST Sunday projections remain provisional. Show the source credit and read the India-net basis. Deliver in clear, energetic English.
+
+| Time | Narration |
+| --- | --- |
+| 0:00–0:08 | Eetha is tracking thirty-three point one seven crore this weekend. That’s India net, with Sunday still provisional. |
+| 0:08–0:14 | Saturday alone brought in twelve point two crore in India net. |
+| 0:14–0:22 | The tracker projected fourteen point six two crore on Sunday night. That puts Eetha ahead among these five. |
+| 0:22–0:29 | Ramayana is tracking eleven point three four crore for the same three days. |
+| 0:29–0:38 | Telugu newcomer Idupu Kayitham is close behind. Its opening weekend is tracking ten point eight five crore India net. |
+| 0:38–0:44 | Vrushakarma is looking at seven point zero seven crore. |
+| 0:44–0:50 | And Maatrubhumi is tracking three point eight seven crore. |
+| 0:50–0:58 | These are trade estimates from Sunday night. Which film surprised you? Tell us below and follow Box Office Bytes. |
+
+[Timed captions](evening-v2.en.srt) · [Exact scene JSON](prompts/video-prompt.json) · [Publishing copy](youtube-metadata.md#evening-v2--6-8-pm-ist)

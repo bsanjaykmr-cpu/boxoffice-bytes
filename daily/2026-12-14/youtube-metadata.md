@@ -34,3 +34,27 @@ Eetha box office, Ramayana collection, weekend box office India, Idupu Kayitham 
 
 **After verified Sunday close**  
 Update the reporting period, title, description and cover to reflect the final three-day data. Use the recorded poster credits and relevant source links from [references.md](references.md).
+
+## Evening v2 | 6–8 PM IST
+
+**Title**
+Eetha Tracks ₹33.17 Cr | Weekend Box Office India
+
+**Description**
+Eetha’s projected second-weekend India net leads this five-film roundup. Ramayana and Telugu opener Idupu Kayitham are close in the weekend estimates. The 11–13 December figures use BoxOffice India 24’s 21:45 IST Sunday projections and its Friday–Saturday India-net day rows. Sunday and the three-day totals are provisional.
+
+Sources and poster credits https://github.com/bsanjaykmr-cpu/boxoffice-bytes/blob/main/daily/2026-12-14/references.md#evening-v2--sunday-projections
+
+#BoxOfficeBytes #Eetha #Ramayana #IndianBoxOffice #TeluguCinema
+
+**Tags**
+Eetha box office, Shraddha Kapoor, Ramayana box office, Idupu Kayitham box office, Vrushakarma, Maatrubhumi, weekend collection, India net, Telugu cinema, Box Office Bytes
+
+**Cover**
+EETHA / ₹33.17 CR / INDIA NET · 11–13 DEC / PROVISIONAL. Use the local Eetha portrait cover where cleared. The [original cinema-art cover](assets/evening-v2/cover.jpg) is the public repo asset.
+
+**Pinned comment**
+Which film surprised you this weekend? Would you call it a hit or a flop? Tell us why.
+
+**Publishing**
+Monday, 14 December 2026, 18:00–20:00 IST. Suggested 19:00 IST. Prepared for review and scheduling.
