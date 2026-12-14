@@ -1,0 +1,150 @@
+{
+  "edition": "evening-v1",
+  "date": "2026-12-15",
+  "scheduledWindowIST": "18:00–20:00",
+  "suggestedTimeIST": "19:00",
+  "platformScheduleVerified": false,
+  "reportingCutoffIST": "2026-12-14T21:35:00+05:30",
+  "durationFrames": 1680,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video": "H.264",
+    "audio": "AAC"
+  },
+  "reference": "https://www.youtube.com/shorts/4S1VwzJrs70",
+  "posterManifestRepoPath": "daily/2026-12-15/prompts/poster-manifest.json",
+  "coverRepoPath": "daily/2026-12-15/assets/cover.jpg",
+  "coverUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/cover.jpg",
+  "supportingBackgroundRepoPath": "daily/2026-12-15/assets/cinema-plate.jpg",
+  "supportingBackgroundUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/cinema-plate.jpg",
+  "scenes": [
+    {
+      "id": "shraddha-fee",
+      "startFrame": 0,
+      "endFrameExclusive": 240,
+      "posterId": "shraddha",
+      "backgroundRepoPath": "daily/2026-12-15/assets/posters/eetha-shraddha.jpg",
+      "graphicRepoPath": "daily/2026-12-15/assets/shraddha-fee.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/shraddha-fee.png",
+      "label": "SHRADDHA KAPOOR",
+      "heroText": "₹15 CR",
+      "metricLabel": "REPORTED CAST FEE",
+      "qualifier": "30 NOV 2026 · MEDIA REPORT",
+      "labelIn": 1,
+      "amountIn": 8,
+      "sourceUrl": "https://www.livemint.com/entertainment/is-shraddha-kapoor-the-highest-paid-actor-in-eetha-with-a-rs-15-crore-fee-here-s-what-we-know-about-the-cast-s-salaries/amp-11796053830826.html",
+      "motion": "Portrait or supporting plate fills frame. Cut on beat, push 104–109%, label then hero. Hold date and status with the hero.",
+      "narration": [
+        "Fifteen crore for Shraddha Kapoor in Eetha?",
+        "That’s the reported fee, and there’s a catch."
+      ]
+    },
+    {
+      "id": "randeep-fee",
+      "startFrame": 240,
+      "endFrameExclusive": 480,
+      "posterId": "randeep",
+      "backgroundRepoPath": "daily/2026-12-15/assets/posters/eetha-randeep.jpg",
+      "graphicRepoPath": "daily/2026-12-15/assets/randeep-fee.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/randeep-fee.png",
+      "label": "RANDEEP HOODA",
+      "heroText": "₹3.50 CR",
+      "metricLabel": "REPORTED CAST FEE",
+      "qualifier": "30 NOV 2026 · MEDIA REPORT",
+      "labelIn": 1,
+      "amountIn": 8,
+      "sourceUrl": "https://www.livemint.com/entertainment/is-shraddha-kapoor-the-highest-paid-actor-in-eetha-with-a-rs-15-crore-fee-here-s-what-we-know-about-the-cast-s-salaries/amp-11796053830826.html",
+      "motion": "Portrait or supporting plate fills frame. Cut on beat, push 104–109%, label then hero. Hold date and status with the hero.",
+      "narration": [
+        "The same reports put Randeep Hooda at three point five crore.",
+        "Both figures are media claims."
+      ]
+    },
+    {
+      "id": "cast-correction",
+      "startFrame": 480,
+      "endFrameExclusive": 780,
+      "posterId": null,
+      "backgroundRepoPath": "daily/2026-12-15/assets/cinema-plate.jpg",
+      "graphicRepoPath": "daily/2026-12-15/assets/cast-correction.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/cast-correction.png",
+      "label": "CAST CHECK",
+      "heroText": "NANA PATEKAR",
+      "metricLabel": "DIRECTOR SAYS HE WAS NEVER CAST",
+      "qualifier": "MID-DAY INTERVIEW · 11 DEC 2026",
+      "labelIn": 1,
+      "amountIn": 8,
+      "sourceUrl": "https://www.mid-day.com/entertainment/bollywood-news/article/laxman-utekar-clarifies-nana-patekar-was-never-part-of-shraddha-kapoor-eetha-23663547",
+      "motion": "Portrait or supporting plate fills frame. Cut on beat, push 104–109%, label then hero. Hold date and status with the hero.",
+      "narration": [
+        "Here’s why that list needs a second look.",
+        "Director Laxman Utekar says Nana Patekar was never cast in Eetha."
+      ]
+    },
+    {
+      "id": "crew-credits",
+      "startFrame": 780,
+      "endFrameExclusive": 1080,
+      "posterId": "ensemble",
+      "backgroundRepoPath": "daily/2026-12-15/assets/posters/eetha-alt.jpg",
+      "graphicRepoPath": "daily/2026-12-15/assets/crew-credits.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/crew-credits.png",
+      "label": "BEHIND EETHA",
+      "heroText": "UTEKAR  /  AJAY–ATUL",
+      "metricLabel": "DIRECTOR  /  MUSIC",
+      "qualifier": "FEES UNCONFIRMED · 14 DEC 2026",
+      "labelIn": 1,
+      "amountIn": 8,
+      "sourceUrl": "https://www.maddockfilms.com/",
+      "motion": "Portrait or supporting plate fills frame. Cut on beat, push 104–109%, label then hero. Hold date and status with the hero.",
+      "narration": [
+        "Maddock credits Utekar as director and Ajay Atul for music.",
+        "Their fees remain unconfirmed, along with the rest of the roundup."
+      ]
+    },
+    {
+      "id": "weekend-context",
+      "startFrame": 1080,
+      "endFrameExclusive": 1440,
+      "posterId": "shraddha",
+      "backgroundRepoPath": "daily/2026-12-15/assets/posters/eetha-shraddha.jpg",
+      "graphicRepoPath": "daily/2026-12-15/assets/weekend-context.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/weekend-context.png",
+      "label": "EETHA",
+      "heroText": "₹32.50 CR",
+      "metricLabel": "INDIA NET · 11–13 DEC 2026",
+      "qualifier": "SACNILK · COMPLETED WEEKEND",
+      "labelIn": 1,
+      "amountIn": 8,
+      "sourceUrl": "https://www.sacnilk.com/news/eetha-dominates-weekend-box-office-in-india-as-ramayana-outgrosses-new-releases-in-its-sixth-weekend",
+      "motion": "Portrait or supporting plate fills frame. Cut on beat, push 104–109%, label then hero. Hold date and status with the hero.",
+      "narration": [
+        "Here’s the number we can track. Sacnilk puts Eetha’s second weekend at thirty-two point five crore India net.",
+        "That’s domestic ticket revenue excluding tax."
+      ]
+    },
+    {
+      "id": "cta",
+      "startFrame": 1440,
+      "endFrameExclusive": 1680,
+      "posterId": null,
+      "backgroundRepoPath": "daily/2026-12-15/assets/cinema-plate.jpg",
+      "graphicRepoPath": "daily/2026-12-15/assets/cta.png",
+      "graphicUrl": "https://raw.githubusercontent.com/bsanjaykmr-cpu/boxoffice-bytes/main/daily/2026-12-15/assets/cta.png",
+      "label": "WHICH PERFORMANCE",
+      "heroText": "STOOD OUT?",
+      "metricLabel": "COMMENT BELOW",
+      "qualifier": "BOX OFFICE BYTES",
+      "labelIn": 1,
+      "amountIn": 8,
+      "sourceUrl": null,
+      "motion": "Portrait or supporting plate fills frame. Cut on beat, push 104–109%, label then hero. Hold date and status with the hero.",
+      "narration": [
+        "Who stood out in Eetha for you?",
+        "Tell us in the comments, and follow Box Office Bytes."
+      ]
+    }
+  ]
+}

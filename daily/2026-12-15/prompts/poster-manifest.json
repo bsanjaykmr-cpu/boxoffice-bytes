@@ -1,0 +1,54 @@
+{
+  "edition": "evening-v1",
+  "review": "File format, dimensions, hash, actor identity and published credit checked on 14 December. Download to the repo-relative local path. Keep source art outside the public repo.",
+  "posters": [
+    {
+      "id": "shraddha",
+      "film": "Eetha",
+      "credit": "Shraddha Kapoor as Vithabai, Maddock Films studio key art",
+      "sourcePage": "https://www.maddockfilms.com/",
+      "downloadUrl": "https://www.maddockfilms.com/_app/immutable/assets/ccdb67c1de18.eafRkhPC.jpeg",
+      "repoPath": "daily/2026-12-15/assets/posters/eetha-shraddha.jpg",
+      "localOnly": true,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "fileType": "JPEG",
+      "sha256": "f4c0b8095b125fd29bcbc1919fc2952ace696c95dc1488fb2caa8ff2b0bf6652",
+      "focusX": 0.44
+    },
+    {
+      "id": "randeep",
+      "film": "Eetha",
+      "credit": "Randeep Hooda as Anna Sawant, courtesy @MaddockFilms/X via FilmiBeat",
+      "sourcePage": "https://www.filmibeat.com/bollywood/movies/eetha/photos.html",
+      "downloadUrl": "https://images.filmibeat.com/ph-big/2026/10/eetha1793355700_1.jpg",
+      "repoPath": "daily/2026-12-15/assets/posters/eetha-randeep.jpg",
+      "localOnly": true,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "fileType": "JPEG",
+      "sha256": "5486da857744d8d379658750aa83eb748e9730473043cfb2b04bf4ca46323622",
+      "focusX": 0.47
+    },
+    {
+      "id": "ensemble",
+      "film": "Eetha",
+      "credit": "Shraddha Kapoor in a credited Maddock Films Eetha publicity still",
+      "sourcePage": "https://www.maddockfilms.com/",
+      "downloadUrl": "https://www.maddockfilms.com/_app/immutable/assets/daf93eb13a04.C_Eh7kJK.jpeg",
+      "repoPath": "daily/2026-12-15/assets/posters/eetha-alt.jpg",
+      "localOnly": true,
+      "dimensions": [
+        1600,
+        745
+      ],
+      "fileType": "JPEG",
+      "sha256": "a23f3259596ddfc0d48b3f972bbf0794eb577fa4da22f3f195d1d3c2f4446d10",
+      "focusX": 0.52
+    }
+  ]
+}
