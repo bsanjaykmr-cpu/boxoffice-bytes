@@ -1,20 +1,36 @@
-# Sources and provenance
+# Sources and Reference Images – 15 Dec 2026
 
-Checked through **14 December 2026, 21:35 IST**.
+**Checked through 15 December 2026.**
 
-- [Mint fee roundup · 30 Nov 2026](https://www.livemint.com/entertainment/is-shraddha-kapoor-the-highest-paid-actor-in-eetha-with-a-rs-15-crore-fee-here-s-what-we-know-about-the-cast-s-salaries/amp-11796053830826.html)
-- [Mid-Day fee roundup · attributes figures to Times Now](https://www.mid-day.com/entertainment/bollywood-news/article/eetha-from-shraddha-kapoor-to-randeep-hooda-heres-what-the-cast-earned-23662023)
-- [Times of India fee roundup · attributes the lead figure to News18](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-cast-fees-revealed-heres-how-much-shraddha-kapoor-gets-for-the-classic-film-while-randeep-hooda-earns-rs-3-5-crore/articleshow/136290490.cms)
-- [Mid-Day interview with director Laxman Utekar · 11 Dec, 15:49 IST](https://www.mid-day.com/entertainment/bollywood-news/article/laxman-utekar-clarifies-nana-patekar-was-never-part-of-shraddha-kapoor-eetha-23663547)
-- [ABP Live · follow-up on the casting correction](https://news.abplive.com/entertainment/celebrities/nana-patekar-was-never-part-of-eetha-filmmaker-on-late-actor-s-casting-in-shraddha-kapoor-film-1879818)
-- [BoxOfficeX · single-source crew-pay estimates, excluded](https://boxofficex.in/article/eetha-pre-release-business-budget-rights)
-- [Maddock Films · official film credits and lead publicity still](https://www.maddockfilms.com/)
-- [Maddock Films · official trailer and credits](https://www.youtube.com/watch?v=nCa4BGy3MJ8)
-- [FilmiBeat · Eetha publicity stills credited to Maddock Films](https://www.filmibeat.com/bollywood/movies/eetha/photos.html)
-- [Sacnilk · completed weekend trade report · 14 Dec, 16:43 IST](https://www.sacnilk.com/news/eetha-dominates-weekend-box-office-in-india-as-ramayana-outgrosses-new-releases-in-its-sixth-weekend)
-- [Rediff · Sunday and weekend cross-check · 14 Dec, 16:02 IST](https://m.rediff.com/amp/movies/report/box-office-eetha-continues-its-winning-run/20261214.htm)
-- [Boxoffy · domestic nett and worldwide cross-check · 14 Dec](https://www.boxoffy.com/india-box-office.html)
+## Fee Articles (Trade Estimates)
+- [News18 – Eetha Cast Fees (Shraddha ₹15 Cr)](https://www.news18.com/movies/bollywood/eetha-cast-fees-shraddha-kapoor-takes-home-rs-15-crore-randeep-hooda-earns-rs-3-5-crore-ws-l-10446294.html)
+- [Times Now – Eetha Fees](https://www.timesnownews.com/entertainment-news/bollywood/eetha-cast-fees-rs-15-crore-for-shraddha-kapoor-how-much-does-randeep-hooda-earn-article-156585814)
+- [Mint – Shraddha highest paid in Eetha](https://www.livemint.com/entertainment/is-shraddha-kapoor-the-highest-paid-actor-in-eetha-with-a-rs-15-crore-fee-here-s-what-we-know-about-the-cast-s-salaries/amp-11796053830826.html)
+- [Mid-Day – Eetha cast fees](https://www.mid-day.com/entertainment/bollywood-news/article/eetha-from-shraddha-kapoor-to-randeep-hooda-heres-what-the-cast-earned-23662023)
+- [Times of India – Eetha fees](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-cast-fees-revealed-heres-how-much-shraddha-kapoor-gets-for-the-classic-film-while-randeep-hooda-earns-rs-3-5-crore/articleshow/136290490.cms)
 
-- [Image provenance, direct source URLs and hashes](prompts/poster-manifest.json)
-- [Weekly editorial plan](https://github.com/bsanjaykmr-cpu/boxoffice-bytes/blob/main/weekly-plan/2026-12-13-to-19.md)
-- [Visual pacing reference](https://www.youtube.com/shorts/4S1VwzJrs70) · [Sunday canonical brief](https://github.com/bsanjaykmr-cpu/boxoffice-bytes/blob/main/daily/2026-12-13/prompts/anti-gravity-poster-led-prompt.md)
+## Official / High-Quality Poster Sources
+### Eetha (Shraddha Kapoor)
+- FilmiBeat gallery: https://www.filmibeat.com/bollywood/movies/eetha/photos.html
+- Sacnilk poster article: https://www.sacnilk.com/news/maddock-films-drops-new-poster-as-shraddha-kapoors-eetha-trailer-arrives-on-october-30
+- Movie'n'co poster: https://www.movienco.co.uk/films/eetha/poster/42109/
+- Glamsham / Maddock stills
+
+### Ramayana (Ranbir, Yash, Sai Pallavi)
+- Times of India character posters: https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-new-posters-ranbir-kapoor-sai-pallavi-and-ravie-dubeys-vanvaas-looks-unveiled-yash-impresses-as-ravana-netizens-say-first-day-400-crore-confirm/articleshow/134513633.cms
+- Bollywood Hungama Yash as Ravana: https://www.bollywoodhungama.com/news/bollywood/ramayana-makers-unveil-new-poster-featuring-yash-as-ravana-after-special-event-with-mrbeast/
+- India TV ensemble posters
+- ET Now posters
+
+## Direct Image URLs (for quick use / download)
+- Eetha poster (Sacnilk): https://cdn.sacnilk.com/image/news300/1000028229.jpg
+- Eetha FilmiBeat OG: https://images.filmibeat.com/ph-big/img_og/eetha1793170113.jpg
+- Ramayana vanvaas group (TOI): https://static.toiimg.com/photo/134513633.cms
+- Yash as Ravana (Bollywood Hungama): https://media5.bollywoodhungama.in/wp-content/uploads/2026/09/Ramayana-new-poster.jpeg
+
+## Notes
+- Prefer official posters or high-resolution stills from Maddock / production.
+- Always label fees as "trade estimates / reported".
+- For light theme videos, use posters as background layers with soft pink-gray overlays if needed.
+
+**Weekly plan:** https://github.com/bsanjaykmr-cpu/boxoffice-bytes/blob/main/weekly-plan/2026-12-13-to-19.md
