@@ -1,0 +1,70 @@
+{
+  "edition": "2026-12-15-evening-v1",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "durationSeconds": 42.5,
+  "audio": {
+    "masterVoiceover": {
+      "file": "daily/2026-12-15/assets/audio/boxofficebytes-2026-12-15-elevenlabs.mp3",
+      "source": "https://elevenlabs.io/app/flows/d24kCspIkgkZeKkX85vR",
+      "voice": "Vagmin – Energetic Social Media Host (eleven_v3)",
+      "generationId": "uf5UHXyywpN5qwYuIChU",
+      "durationSeconds": 40.8
+    },
+    "bgmAndSfx": {
+      "file": "render/dec15-evening-antigravity/public/audio/bed-bgm-sfx.m4a",
+      "license": "Original synthesized BGM and SFX (cleared)"
+    }
+  },
+  "presenter": {
+    "file": "render/avengers-doomsday-claude-v2/public/host/host_chest.png",
+    "note": "Approved presenter cutout preserved without face/hair/glasses alteration"
+  },
+  "posters": [
+    {
+      "id": "eetha-sacnilk",
+      "film": "Eetha",
+      "sourceUrl": "https://cdn.sacnilk.com/image/news300/1000028229.jpg",
+      "localPath": "daily/2026-12-15/assets/posters/eetha-sacnilk.jpg",
+      "bytes": 113779
+    },
+    {
+      "id": "eetha-filmibeat",
+      "film": "Eetha",
+      "sourceUrl": "https://images.filmibeat.com/ph-big/img_og/eetha1793170113.jpg",
+      "localPath": "daily/2026-12-15/assets/posters/eetha-filmibeat.jpg",
+      "bytes": 216280
+    },
+    {
+      "id": "eetha-randeep",
+      "film": "Eetha (Randeep Hooda)",
+      "sourceUrl": "https://images.filmibeat.com/ph-big/2026/10/eetha1793355700_1.jpg",
+      "localPath": "daily/2026-12-15/assets/posters/eetha-randeep.jpg",
+      "bytes": 550522
+    },
+    {
+      "id": "ramayana-vanvaas",
+      "film": "Ramayana",
+      "sourceUrl": "https://static.toiimg.com/photo/134513633.cms",
+      "localPath": "daily/2026-12-15/assets/posters/ramayana-vanvaas.jpg",
+      "bytes": 95434
+    },
+    {
+      "id": "yash-ravana",
+      "film": "Ramayana (Yash as Ravana)",
+      "sourceUrl": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/09/Ramayana-new-poster.jpeg",
+      "localPath": "daily/2026-12-15/assets/posters/yash-ravana.jpg",
+      "bytes": 40010
+    }
+  ],
+  "generatedBackgrounds": [
+    "daily/2026-12-15/assets/generated/cinema-plate.jpg"
+  ],
+  "mediaHeadlines": [
+    "News18 (Shraddha ₹15 Cr / Randeep ₹3.5 Cr)",
+    "Times Now (Eetha Cast Fees)",
+    "Mint (Shraddha highest paid in Eetha)",
+    "Mid-Day (Eetha cast earnings)",
+    "Times of India (Eetha cast fees revealed)"
+  ]
+}
