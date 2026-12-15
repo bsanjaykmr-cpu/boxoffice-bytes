@@ -1,0 +1,54 @@
+{
+  "edition": "evening-v1",
+  "policy": "Downloaded, decoded, credited and visually checked. Keep source artwork local. Verify file signature, dimensions and SHA-256 after downloading.",
+  "posters": [
+    {
+      "id": "rama",
+      "film": "Ramayana: Rise of a Legend",
+      "credit": "World of Ramayana vanvaas publicity poster, published by Times of India",
+      "sourcePage": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-new-posters-ranbir-kapoor-sai-pallavi-and-ravie-dubeys-vanvaas-looks-unveiled-yash-impresses-as-ravana-netizens-say-first-day-400-crore-confirm/articleshow/134513633.cms",
+      "downloadUrl": "https://static.toiimg.com/photo/134513633.cms",
+      "filename": "ramayana-vanvaas.jpg",
+      "repoPath": "daily/2026-12-16/assets/posters/ramayana-vanvaas.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "af1d43c5aa86003efbd97f877e06da37630e796b176ed7e3c05ec2bd0fb6a4f2"
+    },
+    {
+      "id": "ravana",
+      "film": "Ramayana: Rise of a Legend",
+      "credit": "World of Ramayana character publicity for Yash as Ravana, published by Bollywood Hungama",
+      "sourcePage": "https://www.bollywoodhungama.com/news/bollywood/ramayana-makers-unveil-new-poster-featuring-yash-as-ravana-after-special-event-with-mrbeast/",
+      "downloadUrl": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/09/Ramayana-new-poster.jpeg",
+      "filename": "ramayana-ravana.jpg",
+      "repoPath": "daily/2026-12-16/assets/posters/ramayana-ravana.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        620,
+        450
+      ],
+      "sha256": "52c56dac072dd4cad3c184b7443020e707c369ab15502362bd77ec673e692457"
+    },
+    {
+      "id": "key-art",
+      "film": "Ramayana: Rise of a Legend",
+      "credit": "Sony Pictures official theatrical key art",
+      "sourcePage": "https://ramayanariseofalegend.com/gallery/",
+      "downloadUrl": "https://ramayanariseofalegend.com/images/synopsis_poster.jpg",
+      "filename": "ramayana-key-art.jpg",
+      "repoPath": "daily/2026-12-16/assets/posters/ramayana-key-art.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1400,
+        2100
+      ],
+      "sha256": "b4030a375e70b7920d3ff515b6c0160d32b191935f3e8bf8bd75ab7a4ddc76d7"
+    }
+  ]
+}
