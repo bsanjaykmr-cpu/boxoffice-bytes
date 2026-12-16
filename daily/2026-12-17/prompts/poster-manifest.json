@@ -1,0 +1,111 @@
+{
+  "edition": "evening-v1",
+  "policy": "Downloaded, decoded, credited and visually checked. Keep source artwork local. Verify file signature, dimensions and SHA-256 after downloading.",
+  "posters": [
+    {
+      "id": "doom",
+      "credit": "Marvel Studios official publicity still of Robert Downey Jr. as Victor von Doom",
+      "sourcePage": "https://movies.disney.com/avengers-doomsday",
+      "downloadUrl": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_12_917b0588.jpeg?region=0,0,1300,730",
+      "filename": "doom.jpg",
+      "repoPath": "daily/2026-12-17/assets/posters/doom.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        730
+      ],
+      "cropPixels": [
+        441,
+        0,
+        852,
+        730
+      ],
+      "sha256": "0b45124732e1dbe1a4afefb128f47bb69fdd5b9f1d725d13b9acae67a37b92aa"
+    },
+    {
+      "id": "dune",
+      "credit": "Warner Bros. India official Dune trailer key image, Timothée Chalamet as Paul",
+      "sourcePage": "https://www.youtube.com/watch?v=okkQl4_nkRs",
+      "downloadUrl": "https://i.ytimg.com/vi/okkQl4_nkRs/maxresdefault.jpg",
+      "filename": "dune-alt.jpg",
+      "repoPath": "daily/2026-12-17/assets/posters/dune-alt.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "cropPixels": [
+        600,
+        0,
+        965,
+        650
+      ],
+      "sha256": "78f781d6ed5df991af7ef15cdc8581a438402ce0190ead37f62be230a4f5907a"
+    },
+    {
+      "id": "rama",
+      "credit": "World of Ramayana vanvaas artwork via Times of India",
+      "sourcePage": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-new-posters-ranbir-kapoor-sai-pallavi-and-ravie-dubeys-vanvaas-looks-unveiled-yash-impresses-as-ravana-netizens-say-first-day-400-crore-confirm/articleshow/134513633.cms",
+      "downloadUrl": "https://static.toiimg.com/photo/134513633.cms",
+      "filename": "ramayana.jpg",
+      "repoPath": "daily/2026-12-17/assets/posters/ramayana.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "cropPixels": [
+        442,
+        0,
+        847,
+        720
+      ],
+      "sha256": "af1d43c5aa86003efbd97f877e06da37630e796b176ed7e3c05ec2bd0fb6a4f2"
+    },
+    {
+      "id": "chor",
+      "credit": "Netflix India official trailer cover showing Yami Gautam Dhar",
+      "sourcePage": "https://www.youtube.com/watch?v=GdQmEBFxuJg",
+      "downloadUrl": "https://i.ytimg.com/vi/GdQmEBFxuJg/maxresdefault.jpg",
+      "filename": "chor.jpg",
+      "repoPath": "daily/2026-12-17/assets/posters/chor.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "cropPixels": [
+        335,
+        79,
+        625,
+        595
+      ],
+      "sha256": "132bdb3673ba8b24de622b0f962c06a4ff0373613c79ba13f43abd81714e5241"
+    },
+    {
+      "id": "mega",
+      "credit": "Netflix India announcement cover featuring Chiranjeevi",
+      "sourcePage": "https://www.youtube.com/watch?v=fuJgLsOiUPw",
+      "downloadUrl": "https://i.ytimg.com/vi/fuJgLsOiUPw/maxresdefault.jpg",
+      "filename": "megaverse.jpg",
+      "repoPath": "daily/2026-12-17/assets/posters/megaverse.jpg",
+      "localOnly": true,
+      "format": "JPEG",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "cropPixels": [
+        642,
+        140,
+        1030,
+        720
+      ],
+      "sha256": "02002229b1c4258d5f708b1fa36b1ab393bd0205e8a3ede8b18800e3e3ae5076"
+    }
+  ]
+}
