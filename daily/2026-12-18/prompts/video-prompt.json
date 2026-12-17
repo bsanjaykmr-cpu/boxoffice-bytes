@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "edition": "evening-v1",
+  "duration_seconds": 52,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video": "H.264",
+    "audio": "AAC"
+  },
+  "reporting_cutoff_ist": "2026-12-17T19:39:00+05:30",
+  "style_reference": "https://www.youtube.com/shorts/4S1VwzJrs70",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4,
+      "label": "DUNE PART THREE",
+      "headline": "FRIDAY OPENING",
+      "visual": "Official Dune key art full frame; subtle push"
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "label": "18 DEC 2026",
+      "headline": "INDIA",
+      "visual": "Official still with date card"
+    },
+    {
+      "start": 10,
+      "end": 18,
+      "label": "TRACKER SNAPSHOT",
+      "headline": "17 DEC • 7:39 PM IST",
+      "visual": "Darkened still with source/time card"
+    },
+    {
+      "start": 18,
+      "end": 26,
+      "label": "INDIA ADVANCE GROSS",
+      "headline": "₹4.71 CR",
+      "visual": "Official key art; separate label and number reveal"
+    },
+    {
+      "start": 26,
+      "end": 33,
+      "label": "TICKETS SOLD",
+      "headline": "1,24,532",
+      "visual": "Original ticket-stub motion graphic"
+    },
+    {
+      "start": 33,
+      "end": 39,
+      "label": "SHOWS / CITIES",
+      "headline": "3,277 / 225",
+      "visual": "Original data graphic"
+    },
+    {
+      "start": 39,
+      "end": 46,
+      "label": "HYDERABAD ADVANCE GROSS",
+      "headline": "₹55.52 LAKH",
+      "visual": "Original city card"
+    },
+    {
+      "start": 46,
+      "end": 52,
+      "label": "ADVANCE ≠ FINAL COLLECTION",
+      "headline": "WHAT'S YOUR EXPECTATION?",
+      "visual": "Official key art with disclaimer"
+    }
+  ],
+  "audio": {
+    "voice": "Telugu-English narration from script.md",
+    "music": "minimal low cinematic pulse",
+    "sfx": "short impacts on number reveals"
+  },
+  "disclaimer": "Advance-booking tracker estimate; not final opening collection."
+}
