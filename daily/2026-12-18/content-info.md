@@ -1,6 +1,6 @@
 # Dune: Part Three — Friday opening advance snapshot
 
-**Reporting cutoff:** 17 December 2026, 19:39 IST. **Planned publish:** 18 December, 19:00 IST.
+**Reporting cutoff:** 17 December 2026, 20:00 IST. **Planned publish:** 18 December, 19:00 IST.
 
 ## Verified snapshot
 
