@@ -1,0 +1,226 @@
+{
+  "project": "Box Office Bytes — 2026-12-18 Morning Reel",
+  "pillar": "Opening Day / Predictions Teaser",
+  "schedule_slot": "08:00-10:00 AM IST",
+  "status": "PREPRODUCTION_SNAPSHOT_REQUIRES_MORNING_VERIFICATION",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 60,
+    "total_frames": 1800
+  },
+  "style_preset": "original_jailer_inspired_kinetic_editorial",
+  "engine": {
+    "framework": "Remotion",
+    "threejs": "React Three Fiber ambient particles and subtle camera movement",
+    "overlays": "SVG animated charts, editorial cards, ticker tapes, stat stamps"
+  },
+  "palette": {
+    "bg_dark": "#080B0F",
+    "doomsday_emerald": "#10B981",
+    "accent_gold": "#F5C542",
+    "dune_amber": "#E08E45",
+    "alcohol_crimson": "#EF4444",
+    "text_primary": "#F8FAFC"
+  },
+  "editable_variables": {
+    "DAY1_LIVE_NET_CR": 111.03,
+    "DAY1_LIVE_NET_TIMESTAMP": "2026-12-17 19:03 IST",
+    "DAY1_FINAL_NET_CR": null,
+    "DAY1_FINAL_NET_NOTE": "Populate only after confirming a final Day 1 closing report. Do not copy the live estimate into this field.",
+    "DAY1_LIVE_GROSS_CR": 131.02,
+    "DAY1_SHOWS": 20224,
+    "DAY1_ADVANCE_GROSS_INCL_BLOCKS_CR": 120.05,
+    "TOTAL_7DAY_ADVANCE_GROSS_CR": 281.11,
+    "TOTAL_ADVANCE_TICKETS_LAKH": 57.7
+  },
+  "scenes": [
+    {
+      "id": "S1_HOOK",
+      "frames": [
+        0,
+        180
+      ],
+      "background": "BG_01_Doomsday_Hook.png",
+      "headline": "₹100 CR+ DAY 1? DOOMSDAY OPENING TRACKER",
+      "subtext": "Live trade snapshot — verify before publishing",
+      "threejs_fx": "emerald volumetric dust + slow push-in",
+      "sfx": [
+        "sub_boom",
+        "whoosh_fast"
+      ],
+      "editorial_warning": "Do not state first-ever historical claim without independent verification."
+    },
+    {
+      "id": "S2_DOOMSDAY_NUMBERS",
+      "frames": [
+        180,
+        600
+      ],
+      "background": "BG_02_News_Collage_Desk.png",
+      "threejs_fx": "floating gold particles + restrained micro-shake",
+      "metrics": {
+        "live_net_cr": 111.03,
+        "live_gross_cr": 131.02,
+        "shows": 20224,
+        "language_split": [
+          {
+            "label": "English",
+            "net_cr": 63.28,
+            "shows": 10006
+          },
+          {
+            "label": "Hindi",
+            "net_cr": 36.35,
+            "shows": 7475
+          },
+          {
+            "label": "Tamil",
+            "net_cr": 7.07,
+            "shows": 1790
+          },
+          {
+            "label": "Telugu",
+            "net_cr": 4.33,
+            "shows": 953
+          }
+        ],
+        "day1_advance_gross_incl_blocks_cr": 120.05,
+        "total_7day_advance_gross_cr": 281.11,
+        "total_7day_tickets_lakh": 57.7
+      },
+      "snapshot_label": "Sacnilk live snapshot — 17 Dec 2026, 7:03 PM IST; advance figures separately sourced",
+      "sfx": [
+        "stamp_hit",
+        "counter_tick",
+        "paper_rip"
+      ]
+    },
+    {
+      "id": "S3_WEEKEND_WATCH",
+      "frames": [
+        600,
+        960
+      ],
+      "background": "BG_03_Weekend_Clash_Split.png",
+      "threejs_fx": "emerald/amber split rim glow + orbiting HUD ring",
+      "advances": [
+        {
+          "day": "Fri 18 Dec",
+          "value_cr": 48.39,
+          "basis": "excl_blocks"
+        },
+        {
+          "day": "Sat 19 Dec",
+          "value_cr": 56.59,
+          "basis": "gross",
+          "excl_blocks_cr": 50.16
+        },
+        {
+          "day": "Sun 20 Dec",
+          "value_cr": 42.11,
+          "basis": "excl_blocks"
+        }
+      ],
+      "callout": "Can it cross ₹350 Cr weekend?",
+      "callout_type": "question_not_fact",
+      "sfx": [
+        "radar_ping",
+        "whoosh_up"
+      ]
+    },
+    {
+      "id": "S4_SCREEN_CLASH",
+      "frames": [
+        960,
+        1320
+      ],
+      "background_top": "BG_04_Dune_IMAX_Scale.png",
+      "background_bottom": "BG_05_Alcohol_Noir_Telugu.png",
+      "threejs_fx": "desert dust drift + crimson ambient streaks",
+      "top_card": {
+        "title": "DUNE: PART THREE — supplied release-day snapshot",
+        "day1_advance_gross_cr": 5.18,
+        "day1_advance_excl_blocks_cr": 4.41,
+        "tickets_lakh": 1.14,
+        "shows": 3177,
+        "six_day_advance_gross_cr": 18.36,
+        "six_day_advance_excl_blocks_cr": 15.68,
+        "premium_format_share_percent": 54,
+        "premium_format_show_share_percent": 7,
+        "verification": "Recheck source and release status before publishing"
+      },
+      "bottom_card": {
+        "title": "ALCOHOL (TELUGU)",
+        "cast": "Allari Naresh",
+        "director": "Meher Tej",
+        "release_date": "2026-12-18",
+        "producer_label": "Sithara Entertainments",
+        "verification": "Confirm official release status and screen-crunch claim"
+      },
+      "sfx": [
+        "bass_drop_soft",
+        "slice_transition"
+      ]
+    },
+    {
+      "id": "S5_EETHA_HOLD",
+      "frames": [
+        1320,
+        1620
+      ],
+      "background": "BG_06_Eetha_Momentum.png",
+      "threejs_fx": "warm golden bokeh embers rising",
+      "metrics": {
+        "india_net_cr": 105.5,
+        "india_gross_cr": 125.34,
+        "day14_net_cr": 2.75,
+        "day14_shows": 4153
+      },
+      "snapshot_label": "Sacnilk live snapshot — 17 Dec 2026, 9:03 PM IST",
+      "sfx": [
+        "gold_chime",
+        "whoosh_smooth"
+      ]
+    },
+    {
+      "id": "S6_CTA",
+      "frames": [
+        1620,
+        1800
+      ],
+      "background": "BG_01_Doomsday_Hook.png",
+      "threejs_fx": "logo ring burst + fade out",
+      "headline": "YOUR WEEKEND PICK?",
+      "options": [
+        "Doomsday",
+        "Dune 3",
+        "Alcohol"
+      ],
+      "brand": "BOX OFFICE BYTES",
+      "sfx": [
+        "outro_sting"
+      ]
+    }
+  ],
+  "asset_filenames": [
+    "BG_01_Doomsday_Hook.png",
+    "BG_02_News_Collage_Desk.png",
+    "BG_03_Weekend_Clash_Split.png",
+    "BG_04_Dune_IMAX_Scale.png",
+    "BG_05_Alcohol_Noir_Telugu.png",
+    "BG_06_Eetha_Momentum.png"
+  ],
+  "pre_render_checks": [
+    "Verify final Day 1 close; keep separate from live estimate",
+    "Label all figures net/gross/advance and incl/excl blocks",
+    "Recheck Rotten Tomatoes if used",
+    "Verify Dune and Alcohol release status",
+    "Do not state historical superlative without evidence",
+    "Check all six background assets",
+    "Use licensed SFX/music",
+    "Render preview before final"
+  ]
+}
