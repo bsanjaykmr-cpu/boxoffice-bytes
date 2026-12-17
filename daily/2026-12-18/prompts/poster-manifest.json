@@ -1,0 +1,17 @@
+{
+  "artwork": [
+    {
+      "id": "dune_official_key_art",
+      "status": "source_only_not_committed",
+      "local_path": "assets/posters/dune-part-three-official-key-art.jpg",
+      "source": "https://www.youtube.com/watch?v=okkQl4_nkRs",
+      "credit": "Warner Bros. India / Legendary Pictures",
+      "instructions": "Use official distributor publicity artwork only where permitted. Do not extract or redistribute copyrighted frames without rights. Record exact approved source and local filename before rendering."
+    }
+  ],
+  "generated_graphics": [
+    "assets/dune-advance-cover.svg",
+    "assets/dune-advance-card.svg"
+  ],
+  "note": "No poster binary is included; this commit contains source provenance and editable original graphics."
+}
