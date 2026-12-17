@@ -2,7 +2,7 @@
 
 **Publishing:** 18:00–20:00 IST; suggested 19:00. Prepared for scheduling; YouTube schedule unverified.
 
-**Reporting cutoff:** 17 December 2026, 19:39 IST. 45–60 second Telugu-English Short.
+**Reporting cutoff:** 17 December 2026, 20:00 IST. 45–60 second Telugu-English Short.
 
 Research: [content-info.md](content-info.md) · [references.md](references.md) · [script.md](script.md) · [youtube-metadata.md](youtube-metadata.md)
 
