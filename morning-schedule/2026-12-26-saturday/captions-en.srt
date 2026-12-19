@@ -1,0 +1,46 @@
+1
+00:00:00,000 --> 00:00:02,947
+A high rating can look convincing at a
+
+2
+00:00:02,947 --> 00:00:06,437
+glance. Check how many people actually
+voted.
+
+3
+00:00:06,657 --> 00:00:09,165
+Imagine a movie at nine out of ten
+
+4
+00:00:09,165 --> 00:00:12,338
+from twenty votes. A handful of new ratings
+
+5
+00:00:12,338 --> 00:00:14,403
+can move that score quickly.
+
+6
+00:00:14,645 --> 00:00:17,260
+Now imagine eight out of ten from two
+
+7
+00:00:17,260 --> 00:00:20,651
+thousand votes. It reflects a larger sample,
+and
+
+8
+00:00:20,651 --> 00:00:23,337
+the viewers who rated it still matter.
+
+9
+00:00:23,583 --> 00:00:27,187
+These are made-up examples. Check the vote
+count,
+
+10
+00:00:27,187 --> 00:00:30,423
+the review date, and whether the score comes
+
+11
+00:00:30,423 --> 00:00:32,335
+from audiences or critics.

@@ -1,0 +1,4 @@
+{
+  "policy": "Validate decoded size, actor identity, source URL and SHA-256. Download source art locally and keep source copies outside GitHub. General explainers use original illustrative plates.",
+  "posters": []
+}

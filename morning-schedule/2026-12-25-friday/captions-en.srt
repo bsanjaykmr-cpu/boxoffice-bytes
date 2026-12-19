@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:02,610
+How do you read a big advance booking
+
+2
+00:00:02,610 --> 00:00:06,137
+number? Take this dated Avengers Doomsday
+example.
+
+3
+00:00:06,369 --> 00:00:09,778
+At six AM on December seventeenth, Sacnilk
+put
+
+4
+00:00:09,778 --> 00:00:12,742
+Day One India advance gross at about one
+
+5
+00:00:12,742 --> 00:00:16,003
+hundred nine crore, excluding blocked seats.
+
+6
+00:00:16,220 --> 00:00:19,611
+That snapshot covers tickets booked in
+advance for
+
+7
+00:00:19,611 --> 00:00:22,731
+the first day. Walk-ins and later sales
+belong
+
+8
+00:00:22,731 --> 00:00:25,037
+in the full-day collection report.
+
+9
+00:00:25,257 --> 00:00:27,982
+When you see a booking number, check the
+
+10
+00:00:27,982 --> 00:00:31,388
+timestamp, the show date and whether blocked
+seats
+
+11
+00:00:31,388 --> 00:00:32,342
+were included.

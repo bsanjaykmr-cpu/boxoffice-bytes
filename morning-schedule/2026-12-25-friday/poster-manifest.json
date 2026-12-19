@@ -1,0 +1,24 @@
+{
+  "policy": "Validate decoded size, actor identity, source URL and SHA-256. Download source art locally and keep source copies outside GitHub. General explainers use original illustrative plates.",
+  "posters": [
+    {
+      "id": "doom",
+      "path": "morning-schedule/2026-12-25-friday/assets/posters/doom.jpg",
+      "credit": "Marvel Studios official publicity still of Victor von Doom",
+      "sourcePage": "https://movies.disney.com/avengers-doomsday",
+      "downloadUrl": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_12_917b0588.jpeg?region=0,0,1300,730",
+      "size": [
+        1300,
+        730
+      ],
+      "sha256": "0b45124732e1dbe1a4afefb128f47bb69fdd5b9f1d725d13b9acae67a37b92aa",
+      "cropPixels": [
+        443,
+        0,
+        854,
+        730
+      ],
+      "localOnly": true
+    }
+  ]
+}

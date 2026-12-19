@@ -1,0 +1,24 @@
+{
+  "policy": "Validate decoded size, actor identity, source URL and SHA-256. Download source art locally and keep source copies outside GitHub. General explainers use original illustrative plates.",
+  "posters": [
+    {
+      "id": "king-studio",
+      "path": "morning-schedule/2026-12-24-thursday/assets/posters/king-studio.jpg",
+      "credit": "Red Chillies Entertainment official publicity art of Shah Rukh Khan in King",
+      "sourcePage": "https://www.redchillies.com/movies/king",
+      "downloadUrl": "https://staticassets.redchillies.com/wp-content/uploads/2026/11/KingTop_1920-x-676-KING.jpg",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "46dd708d9ec59a3d64bdabe76421b906336c23a9a24f9016348bf60aa8389bcb",
+      "cropPixels": [
+        490,
+        29,
+        1030,
+        900
+      ],
+      "localOnly": true
+    }
+  ]
+}

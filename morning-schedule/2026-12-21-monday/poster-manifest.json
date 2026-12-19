@@ -1,0 +1,24 @@
+{
+  "policy": "Validate decoded size, actor identity, source URL and SHA-256. Download source art locally and keep source copies outside GitHub. General explainers use original illustrative plates.",
+  "posters": [
+    {
+      "id": "eetha",
+      "path": "morning-schedule/2026-12-21-monday/assets/posters/eetha.jpg",
+      "credit": "Maddock Films studio key art of Shraddha Kapoor as Vithabai",
+      "sourcePage": "https://www.maddockfilms.com/",
+      "downloadUrl": "https://www.maddockfilms.com/_app/immutable/assets/ccdb67c1de18.eafRkhPC.jpeg",
+      "size": [
+        1080,
+        1350
+      ],
+      "sha256": "f4c0b8095b125fd29bcbc1919fc2952ace696c95dc1488fb2caa8ff2b0bf6652",
+      "cropPixels": [
+        40,
+        0,
+        1040,
+        1150
+      ],
+      "localOnly": true
+    }
+  ]
+}
