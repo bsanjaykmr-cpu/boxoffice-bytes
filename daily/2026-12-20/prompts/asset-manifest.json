@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "edition": "evening-v1",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "format": "PNG",
+  "assets": [
+    {
+      "id": "01-logo-sting",
+      "segment": "Opening logo",
+      "repoPath": "daily/2026-12-20/assets/01-logo-sting.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Center the channel logo between the gold film strips.",
+      "bytes": 2049289,
+      "sha256": "6718f138219b94f0d1b4c1abd1bcd7aff238cfa9dbaa0741301ad311699c534c"
+    },
+    {
+      "id": "02-newspaper-collage",
+      "segment": "Newspaper collage",
+      "repoPath": "daily/2026-12-20/assets/02-newspaper-collage.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Place a short headline on the blank central clipping.",
+      "bytes": 3355142,
+      "sha256": "5e44cd1b873a697a5ba3adb388863a13bf1d73adb0a3290b71ef6048e84dcddc"
+    },
+    {
+      "id": "03-charter-vs-economy",
+      "segment": "Rajinikanth · charter vs economy",
+      "repoPath": "daily/2026-12-20/assets/03-charter-vs-economy.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Keep the headline in the pale top quarter. Charter is on the left and economy is on the right.",
+      "bytes": 2564273,
+      "sha256": "06a6454f0966e03cec7d8eec548120b3317332d3ef194f858303195eb19ad5d7"
+    },
+    {
+      "id": "04-doomsday-record",
+      "segment": "Doomsday · record number",
+      "repoPath": "daily/2026-12-20/assets/04-doomsday-record.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Center the verified figure and its unit. Put the source and reporting period underneath.",
+      "bytes": 2367348,
+      "sha256": "449f4160047e3b3114be904e1091f1b0bfd22ff5b3e933b4900a803738767387"
+    },
+    {
+      "id": "05-gautam-review",
+      "segment": "Gautam · review card",
+      "repoPath": "daily/2026-12-20/assets/05-gautam-review.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Set the review card in the charcoal center, clear of the colored lights.",
+      "bytes": 2177731,
+      "sha256": "a842311a71f7cc23149db43b4071a2f28448fa0d0d0901f179bd8f64f82dffb4"
+    },
+    {
+      "id": "06-postponed",
+      "segment": "POSTPONED stamp",
+      "repoPath": "daily/2026-12-20/assets/06-postponed.png",
+      "role": "overlay",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "transparent": true,
+      "placement": "Layer over the relevant shot using normal alpha compositing. Keep the original tilt.",
+      "bytes": 1609720,
+      "sha256": "c10ea9c348d79bd1ccafbcb5d6e82d0a367db6fb9a9cc6a0a28b7898e89ba817"
+    },
+    {
+      "id": "07-critics-vs-audience",
+      "segment": "Critics vs audience",
+      "repoPath": "daily/2026-12-20/assets/07-critics-vs-audience.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Place critics on the blue left and audience on the orange right. Align both meters near mid-height.",
+      "bytes": 2276900,
+      "sha256": "eafe2ef479f373f21d94e94a381ee8533391814e218c852b9302a12c63352381"
+    },
+    {
+      "id": "08-end-card",
+      "segment": "End card",
+      "repoPath": "daily/2026-12-20/assets/08-end-card.png",
+      "role": "background",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "transparent": false,
+      "placement": "Put the logo above the play icon and the Subscribe prompt below it.",
+      "bytes": 1549338,
+      "sha256": "edb93602db6291cd18732e132aba29a3489fbd6a36c987a365f24b739a213ee0"
+    }
+  ]
+}
